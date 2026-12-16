@@ -3,10 +3,10 @@ name: GitHub Action Build
 on:
   push:
     branches:
-      - master
+      - termux-boot__
   pull_request:
     branches:
-      - master
+      - termux-boot__
   schedule:
     - cron: "15 0 1 */2 *"
   workflow_dispatch:
